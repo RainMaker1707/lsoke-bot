@@ -1,0 +1,33 @@
+{
+  "name": "lsokebot",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "DiscordJS",
+    "Discord",
+    "Bot",
+    "Bots",
+    "JS",
+    "JavaScript",
+    "slash-command"
+  ],
+  "homepage": "https://github.com/RainMaker1707/lsoke-bot#readme",
+  "bugs": {
+    "url": "https://github.com/RainMaker1707/lsoke-bot/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RainMaker1707/lsoke-bot.git"
+  },
+  "license": "MIT",
+  "author": "RainMaker1707",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "discord.js": "^14.25.1",
+    "fs": "^0.0.1-security"
+  }
+}
